@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-qt"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "SigmaOS Qt GUI toolkit integration — runtime detection and environment management"
+
+[contract]
+provides = ["qt"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"

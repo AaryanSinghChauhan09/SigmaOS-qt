@@ -4,9 +4,12 @@ Machine-readable rules for AI agents working in this repository.
 
 ## Build & Test
 
-This component is scaffolded (README only). Once sources land, use the
-language-appropriate build and test commands and record them here and in
-`COMPONENT.toml`.
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
 
 ## Rules
 
