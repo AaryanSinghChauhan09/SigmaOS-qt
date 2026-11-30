@@ -6,7 +6,9 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const TOOLS: &[&str] = &["qmake", "qmake6", "qtpaths", "cmake", "designer", "linguist", "uic", "rcc", "moc"];
+const TOOLS: &[&str] = &[
+    "qmake", "qmake6", "qtpaths", "cmake", "designer", "linguist", "uic", "rcc", "moc",
+];
 
 fn find_on_path(name: &str) -> Option<PathBuf> {
     let paths = env::var_os("PATH")?;

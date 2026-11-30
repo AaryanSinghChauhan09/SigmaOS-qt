@@ -73,7 +73,11 @@ mod tests {
     #[test]
     fn test_qt6_detection_aaa() {
         // Arrange
-        let rt = QtRuntime { qmake6: true, qtpaths: true, ..Default::default() };
+        let rt = QtRuntime {
+            qmake6: true,
+            qtpaths: true,
+            ..Default::default()
+        };
         // Act
         let v = rt.major_version();
         // Assert
@@ -84,7 +88,10 @@ mod tests {
     #[test]
     fn test_qt5_only_aaa() {
         // Arrange
-        let rt = QtRuntime { qmake: true, ..Default::default() };
+        let rt = QtRuntime {
+            qmake: true,
+            ..Default::default()
+        };
         // Act & Assert
         assert_eq!(rt.major_version(), Some(5));
     }
@@ -101,11 +108,16 @@ mod tests {
     #[test]
     fn test_env_exports_contain_wayland_aaa() {
         // Arrange
-        let rt = QtRuntime { qmake6: true, ..Default::default() };
+        let rt = QtRuntime {
+            qmake6: true,
+            ..Default::default()
+        };
         // Act
         let env = rt.env_exports();
         // Assert
-        assert!(env.iter().any(|(k, v)| k == "QT_QPA_PLATFORM" && v == "wayland"));
+        assert!(env
+            .iter()
+            .any(|(k, v)| k == "QT_QPA_PLATFORM" && v == "wayland"));
         assert!(env.iter().any(|(k, v)| k == "QT_MAJOR_VERSION" && v == "6"));
     }
 
@@ -115,7 +127,10 @@ mod tests {
         let mut tools = BTreeMap::new();
         tools.insert("designer".to_string(), true);
         tools.insert("linguist".to_string(), false);
-        let rt = QtRuntime { tools, ..Default::default() };
+        let rt = QtRuntime {
+            tools,
+            ..Default::default()
+        };
         // Act
         let found = rt.detected_tools();
         // Assert
