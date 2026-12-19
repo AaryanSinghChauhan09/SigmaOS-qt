@@ -1,6 +1,6 @@
 ---
 name: sigmaos-qt-maintenance
-description: Maintain SigmaOS-qt (system): SigmaOS Qt GUI toolkit integration — runtime detection and environment management
+description: "Maintain SigmaOS-qt (system): SigmaOS Qt GUI toolkit integration — runtime detection and environment management"
 ---
 
 # SigmaOS-qt Maintenance & Parity Skill
