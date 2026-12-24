@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-qt
-- **Description:** SigmaOS Qt GUI toolkit integration — runtime detection and environment management
+- **Description:** Qt GUI toolkit integration — runtime detection and environment management
 - **Implementation:** Rust — 2 source file(s), ~286 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: declare GPL-3.0-or-later license in manifest (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
